@@ -1,0 +1,38 @@
+body {
+    font-family: Arial;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60px;
+    background: #f2f2f2;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    cursor: grab;
+    transition: transform 0.2s;
+}
+
+.card:active {
+    cursor: grabbing;
+    transform: scale(0.95);
+}
+
+/* colors */
+.red { background: #ff6b6b; }
+.blue { background: #4dabf7; }
+.green { background: #51cf66; }
+.orange { background: #ffa94d; }
+
+/* empty slot */
+.empty {
+    background: #ddd;
+    border: 2px dashed #aaa;
+}
